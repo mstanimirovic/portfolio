@@ -3,8 +3,8 @@
 > Programmer from Krupanj (near Loznica), Serbia. Third-year student at Singidunum University in Novi Sad. Works on web projects (fullstack, databases, DevOps) and enjoys low-level programming in C, C++ and Rust. Site is available in Serbian and English.
 
 ## Main
-- [Portfolio](https://stanimirovic.org/): single-page personal site
-- [About (plain text)](https://stanimirovic.org/about.txt): full bio in English and Serbian
+- [Portfolio](https://stanimirovic.dev/): single-page personal site
+- [About (plain text)](https://stanimirovic.dev/about.txt): full bio in English and Serbian
 
 ## Contact
 - Email: mladen@stanimirovic.org
