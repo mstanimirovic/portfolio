@@ -1,29 +1,75 @@
+<!DOCTYPE html>
 <html lang="sr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mladen Stanimirovic</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mladen Stanimirović – Programer</title>
+<meta name="description" content="Mladen Stanimirović, student treće godine Univerziteta Singidunum iz Krupnja. Web, fullstack, DevOps i low-level programiranje (C, C++, Rust).">
+<meta name="author" content="Mladen Stanimirović">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#f6f1e7">
+<link rel="canonical" href="https://stanimirovic.org/">
+<link rel="alternate" type="text/plain" href="https://stanimirovic.org/llms.txt" title="LLMs">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👾</text></svg>">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mladen Stanimirović">
+<meta property="og:title" content="Mladen Stanimirović – Programer">
+<meta property="og:description" content="Student iz Krupnja. Web, fullstack, DevOps i low-level programiranje.">
+<meta property="og:url" content="https://stanimirovic.org/">
+<meta property="og:image" content="https://stanimirovic.org/og.jpg">
+<meta property="og:locale" content="sr_RS">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mladen Stanimirović – Programer">
+<meta name="twitter:description" content="Student iz Krupnja. Web, fullstack, DevOps i low-level programiranje.">
+<meta name="twitter:image" content="https://stanimirovic.org/og.jpg">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Mladen Stanimirović","url":"https://stanimirovic.org/",
+"jobTitle":"Software developer","email":"mailto:mladen@stanimirovic.org",
+"homeLocation":{"@type":"Place","name":"Krupanj, Serbia"},
+"affiliation":{"@type":"CollegeOrUniversity","name":"Singidunum University"},
+"knowsLanguage":["sr","en"],
+"knowsAbout":["C","C++","Rust","OpenGL","Web development","Databases","DevOps"],
+"sameAs":["https://github.com/mstanimirovic"]}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Recursive:slnt,wght,CASL,MONO@-15..0,300..1000,0..1,0..1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="index.html">Početna</a>
-      <a href="projects.html">Projekti</a>
-    </nav>
-  </header>
-  <main>
-    <section class="hero">
-      <h1>Ćao, ja sam Mladen Stanimirović 👾</h1>
-      <p>Iz Krupnja sam, kod Loznice. Srednju školu sam završio tamo, na smeru elektrotehničar računara, i tu sam se zainteresovao za programiranje. Sad studiram na trećoj godini Univerziteta Singidunum u Novom Sadu.</p>
-    </section>
+<header>
+  <span class="mono">mladen.</span>
+  <span class="lang" role="group" aria-label="Jezik / Language">
+    <button data-lang="sr" aria-pressed="true">SR</button>
+    <button data-lang="en" aria-pressed="false">EN</button>
+  </span>
+</header>
 
-    <section class="about">
-      <h2>Ukratko o meni</h2>
-      <p>Programiram u dosta jezika, ali mi je najzanimljivije da radim u low-level jezicima (c,c++,rust) jer volim da razumem šta se dešava ispod površine. Najviše radim web projekte: fullstack, baze podataka i DevOps.</p>
-      <p>Volim jednostavne stvari, pixel art igrice, retro estetiku i dizajn koji je čist i funkcionalan. Mislim da je softver danas previše kompleksan bez razloga, i da bi mnogo toga moglo da bude bolje kad bi ljudi malo više pazili šta prave i manje se oslanjali na AI.</p>
-      <p>Na državnom takmičenju iz programiranja osvojio sam 3. mesto. Radio sam program u C++ i OpenGL-u, scadu za prikazivanje nivoa vode, i tom prilikom sam naučio dosta o grafičkom programiranju i C++-u.</p>
-    </section>
-  </main>
+<main>
+  <section>
+    <h1 data-i18n="h1">Ćao, ja sam Mladen Stanimirović</h1>
+    <p data-i18n="intro">Iz Krupnja sam, kod Loznice. Srednju školu sam završio tamo, na smeru elektrotehničar računara, i tu sam se zainteresovao za programiranje. Sad studiram na trećoj godini Univerziteta Singidunum u Novom Sadu.</p>
+  </section>
+
+  <section id="about">
+    <h2 data-i18n="about_h">Ukratko o meni</h2>
+    <p data-i18n="a1">Programiram u dosta jezika, ali mi je najzanimljivije da radim u low-level jezicima (C, C++, Rust) jer volim da razumem šta se dešava ispod površine. Najviše radim web projekte: fullstack, baze podataka i DevOps.</p>
+    <p data-i18n="a2">Volim jednostavne stvari, pixel art igrice, retro estetiku i dizajn koji je čist i funkcionalan. Mislim da je softver danas previše kompleksan bez razloga, i da bi mnogo toga moglo da bude bolje kad bi ljudi malo više pazili šta prave i manje se oslanjali na AI.</p>
+    <p data-i18n="a3">Na državnom takmičenju iz programiranja osvojio sam 3. mesto. Radio sam program u C++ i OpenGL-u, SCADA sistem za prikazivanje nivoa vode, i tom prilikom sam naučio dosta o grafičkom programiranju i C++-u.</p>
+  </section>
+
+  <section id="contact">
+    <h2 data-i18n="contact_h">Kontakt</h2>
+    <p><a href="mailto:mladen@stanimirovic.org">mladen@stanimirovic.org</a><br>
+    <a href="https://github.com/mstanimirovic" rel="me noopener">GitHub</a></p>
+  </section>
+</main>
+
+<footer>© <span id="y">2026</span> Mladen Stanimirović</footer>
+<script src="script.js" defer></script>
 </body>
 </html>

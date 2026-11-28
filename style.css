@@ -1,67 +1,18 @@
-@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-
-
-:root {
-  --bg: #f4ead5;
-  --fg: #2b1d14;
-  color-scheme: light;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #14101f;
-    --fg: #ffb86b;
-    color-scheme: dark;
-  }
-}
-
-:root[data-theme="dark"] {
-  --bg: #14101f;
-  --fg: #ffb86b;
-  color-scheme: dark;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-html,
-body {
-  margin: 0;
-  padding: 0;
-}
-
-body {
-  background: var(--bg);
-  color: var(--text);
-  font-family: "Space Mono", monospace;
-  font-weight: 500;
-  font-style: normal;
-  line-height: 1.6;
-}
-
-nav {
-  display: flex;
-  justify-content: center;
-  gap: 1.5rem;
-  padding: 1.25rem 1rem;
-}
-
-main {
-    margin: 0 5dvw 5dvh;
-}
-
-.project-list {
-  display: grid;
-  gap: 1.5rem;
-  grid-template-columns: 1fr;
-}
-
-@media (min-width: 700px) {
-  main {
-      margin: 0 10dvw 5dvh;
-  }
-  .project-list {
-    grid-template-columns: 1fr 1fr;
-  }
-}
+:root{--bg:#f6f1e7;--ink:#2b2823;--muted:#7a7468;--line:#e3dccd;--accent:#b4532a}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:40rem;padding:0 1.25rem;background:var(--bg);color:var(--ink);font:400 1.05rem/1.7 "Recursive",system-ui,sans-serif;font-variation-settings:"CASL" .4}
+header,footer{display:flex;justify-content:space-between;align-items:center;padding-block:1.5rem}
+footer{color:var(--muted);font-size:.85rem;margin-top:3rem}
+.mono{font-variation-settings:"MONO" 1;font-weight:600}
+main{padding-block:3rem 1rem}
+section{margin-bottom:3rem}
+h1{font-size:clamp(1.9rem,6vw,2.75rem);line-height:1.15;font-weight:800;letter-spacing:-.02em;margin:0 0 1.25rem}
+h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);font-weight:600;font-variation-settings:"MONO" 1;margin:0 0 1rem}
+p{margin:0 0 1rem}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:.2em}
+a:hover{color:var(--accent)}
+.lang button{font:inherit;font-variation-settings:"MONO" 1;font-size:.8rem;background:none;border:1px solid var(--line);padding:.2rem .55rem;cursor:pointer;color:var(--muted)}
+.lang button:first-child{border-radius:6px 0 0 6px}
+.lang button:last-child{border-radius:0 6px 6px 0;border-left:0}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}

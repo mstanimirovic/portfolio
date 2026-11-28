@@ -1,0 +1,7 @@
+/* TEAM */
+Developer: Mladen Stanimirović
+Location: Serbia
+
+/* SITE */
+Stack: HTML, CSS, vanilla JS
+Font: Recursive
