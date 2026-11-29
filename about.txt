@@ -12,4 +12,4 @@ Najviše radi web projekte: fullstack, baze podataka i DevOps. Najzanimljiviji s
 Interesovanja: pixel art igrice, retro estetika, čist i funkcionalan dizajn, jednostavan softver.
 Uspeh: 3. mesto na državnom takmičenju iz programiranja (C++ i OpenGL SCADA sistem za prikaz nivoa vode).
 
-Contact: mladen@stanimirovic.org
+Contact: mladen@stanimirovic.dev
